@@ -3,9 +3,9 @@ import os
 os.umask(0o022)
 
 LINE = (
-    "At dawn on Mount Bromo, watch the sun spill gold across a sea of mist "
-    "while sulphur smoke curls from the crater below, then ride down for "
-    "sizzling sate and sweet tea before the crowds wake."
+    "At dawn on Mount Bromo, watch the sun pour gold across a sea of mist "
+    "while sulphur smoke curls from the crater below, then ride down through "
+    "the ash fields for smoky sate and sweet tea before the crowds wake."
 )
 
 
